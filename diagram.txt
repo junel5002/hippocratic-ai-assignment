@@ -1,0 +1,23 @@
+[User Input]
+      |
+      v
+[Story Generator (LLM)]
+      |
+      v
+[Generated Story]
+      |
+      v
+[LLM Judge (Evaluation)]
+      |
+      v
+[Feedback + Score]
+      |
+      +---- If Score < 8 ----> [Improvement Prompt (LLM)]
+      |                              |
+      |                              v
+      |                      [Improved Story]
+      |                              |
+      +------------------------------+
+                                     |
+                                     v
+                              [Final Output]
